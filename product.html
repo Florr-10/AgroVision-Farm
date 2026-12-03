@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products and Services | AgroVision Farms</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            🌿 AgroVision Farms
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+</header>
+
+
+<!-- PAGE HERO -->
+<section class="inner-hero products-hero">
+    <div class="container">
+
+        <p class="tagline">QUALITY YOU CAN TRUST</p>
+
+        <h1>Our Products and Services</h1>
+
+        <p>Discover our agricultural products and
+           reliable farming solutions.</p>
+
+    </div>
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="products section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="section-label">OUR PRODUCTS</p>
+
+            <h2>Explore Our Farm Products</h2>
+
+            <p>Fresh and quality agricultural produce.</p>
+
+        </div>
+
+
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600"
+                    alt="Quality maize">
+
+                <div class="product-info">
+
+                    <h3>Quality Maize</h3>
+
+                    <p>
+                        Carefully selected maize suitable
+                        for household and commercial use.
+                    </p>
+
+                    <p class="price">GH₵ 250 / Bag</p>
+
+                    <a href="product-details.html?product=maize"
+                       class="btn primary">
+                        View Details
+                    </a>
+
+                    <button onclick="addToCart('Quality Maize', 250)">
+                        Add to Cart
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600"
+                    alt="Fresh vegetables">
+
+                <div class="product-info">
+
+                    <h3>Fresh Vegetables</h3>
+
+                    <p>
+                        Fresh agricultural produce for
+                        healthy meals and everyday use.
+                    </p>
+
+                    <p class="price">GH₵ 80 / Basket</p>
+
+                    <a href="product-details.html?product=vegetables"
+                       class="btn primary">
+                        View Details
+                    </a>
+
+                    <button onclick="addToCart('Fresh Vegetables', 80)">
+                        Add to Cart
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600"
+                    alt="Quality rice">
+
+                <div class="product-info">
+
+                    <h3>Quality Rice</h3>
+
+                    <p>
+                        Quality rice for homes,
+                        restaurants and businesses.
+                    </p>
+
+                    <p class="price">GH₵ 300 / Bag</p>
+
+                    <a href="product-details.html?product=rice"
+                       class="btn primary">
+                        View Details
+                    </a>
+
+                    <button onclick="addToCart('Quality Rice', 300)">
+                        Add to Cart
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="section-label">OUR SERVICES</p>
+
+            <h2>What We Offer</h2>
+
+            <p>Supporting better and more productive agriculture.</p>
+
+        </div>
+
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🌾</div>
+                <h3>Crop Production</h3>
+                <p>
+                    Quality crop production and
+                    agricultural management.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚜</div>
+                <h3>Farm Management</h3>
+                <p>
+                    Farming support and
+                    reliable management solutions.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💧</div>
+                <h3>Irrigation</h3>
+                <p>
+                    Water management and
+                    irrigation solutions.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🌱</div>
+                <h3>Farm Consultancy</h3>
+                <p>
+                    Agricultural guidance and
+                    farming recommendations.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <h2>🌿 AgroVision Farms</h2>
+
+        <p>Growing Today, Feeding Tomorrow.</p>
+
+        <p>Ghana | info@agrovisionfarms.com</p>
+
+        <p class="copyright">
+            &copy; <span id="year"></span> AgroVision Farms.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

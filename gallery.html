@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multimedia Gallery | AgroVision Farms</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            🌿 AgroVision Farms
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+</header>
+
+
+<!-- GALLERY HERO -->
+<section class="inner-hero gallery-hero">
+
+    <div class="container">
+
+        <p class="tagline">A LOOK INTO OUR WORLD</p>
+
+        <h1>Our Multimedia Gallery</h1>
+
+        <p>
+            Explore our agricultural activities,
+            products and farming environment.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="section-label">OUR PHOTOGRAPHS</p>
+
+            <h2>Life at AgroVision Farms</h2>
+
+            <p>A visual collection of agriculture and farm produce.</p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+                    alt="Green farmland">
+
+                <div class="gallery-caption">
+                    <h3>Our Farmland</h3>
+                    <p>Growing and nurturing agricultural produce.</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=800"
+                    alt="Maize crop">
+
+                <div class="gallery-caption">
+                    <h3>Quality Maize</h3>
+                    <p>Our agricultural produce.</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=800"
+                    alt="Fresh vegetables">
+
+                <div class="gallery-caption">
+                    <h3>Fresh Vegetables</h3>
+                    <p>Fresh produce for healthy living.</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=800"
+                    alt="Agricultural landscape">
+
+                <div class="gallery-caption">
+                    <h3>Green Agriculture</h3>
+                    <p>Promoting sustainable farming.</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800"
+                    alt="Farm field">
+
+                <div class="gallery-caption">
+                    <h3>Farm Activities</h3>
+                    <p>Supporting agricultural production.</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800"
+                    alt="Rice grains">
+
+                <div class="gallery-caption">
+                    <h3>Quality Rice</h3>
+                    <p>Quality produce for our customers.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VIDEO GALLERY -->
+<section class="video-section section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="section-label">WATCH AND EXPLORE</p>
+
+            <h2>Our Video Gallery</h2>
+
+            <p>Experience agriculture through multimedia.</p>
+
+        </div>
+
+        <div class="video-container">
+
+            <video controls preload="metadata"
+                   poster="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000">
+
+                <source src="farm-video.mp4" type="video/mp4">
+
+                Your browser does not support HTML video.
+
+            </video>
+
+        </div>
+
+        <p class="video-note">
+            Add your own farm video as farm-video.mp4
+            inside the project folder.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <h2>🌿 AgroVision Farms</h2>
+
+        <p>Growing Today, Feeding Tomorrow.</p>
+
+        <p>Ghana | info@agrovisionfarms.com</p>
+
+        <p class="copyright">
+            &copy; <span id="year"></span> AgroVision Farms.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroVision Farms | Growing Today, Feeding Tomorrow</title>
+
+    <meta name="description" content="AgroVision Farms provides quality agricultural products and farming services in Ghana.">
+
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="logo">🌿 AgroVision Farms</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <!--<nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav> -->
+        <nav id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tagline">WELCOME TO AGROVISION FARMS</p>
+
+        <h1>Growing Today,<br>
+            <span>Feeding Tomorrow.</span>
+        </h1>
+
+        <p>
+            Providing quality agricultural products,
+            sustainable farming solutions and reliable
+            services for a better future.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="btn primary">Explore Products</a>
+            <a href="#about" class="btn secondary">Learn More</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                 alt="Green agricultural farmland">
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">ABOUT OUR COMPANY</p>
+
+            <h2>Growing Quality, Creating Opportunities</h2>
+
+            <p>
+                AgroVision Farms is an agricultural company
+                committed to producing and supplying quality
+                farm products.
+            </p>
+
+            <p>
+                We support sustainable agricultural practices
+                and provide reliable farming solutions to
+                individuals, farmers and businesses.
+            </p>
+
+            <a href="#contact" class="text-link">Contact Our Team →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="products section" id="products">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-label">OUR PRODUCTS</p>
+            <h2>Explore Our Farm Products</h2>
+            <p>Quality agricultural produce for every customer.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600"
+                     alt="Maize">
+
+                <div class="product-info">
+                    <h3>Quality Maize</h3>
+                    <p>Fresh, carefully selected maize.</p>
+                    <p class="price">GH₵ 250 / Bag</p>
+                    <button onclick="addToCart('Quality Maize', 250)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600"
+                     alt="Fresh vegetables">
+
+                <div class="product-info">
+                    <h3>Fresh Vegetables</h3>
+                    <p>Fresh produce for healthy meals.</p>
+                    <p class="price">GH₵ 80 / Basket</p>
+                    <button onclick="addToCart('Fresh Vegetables', 80)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600"
+                     alt="Rice">
+
+                <div class="product-info">
+                    <h3>Quality Rice</h3>
+                    <p>Quality rice for homes and businesses.</p>
+                    <p class="price">GH₵ 300 / Bag</p>
+                    <button onclick="addToCart('Quality Rice', 300)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services section" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-label">OUR SERVICES</p>
+            <h2>What We Offer</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🌾</div>
+                <h3>Crop Production</h3>
+                <p>Quality crop production and farm management.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚜</div>
+                <h3>Farm Management</h3>
+                <p>Reliable farming support and solutions.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💧</div>
+                <h3>Irrigation</h3>
+                <p>Modern irrigation and water management.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🌱</div>
+                <h3>Farm Consultancy</h3>
+                <p>Professional agricultural guidance.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us section">
+
+    <div class="container">
+
+        <p class="section-label">WHY CHOOSE US?</p>
+
+        <h2>Your Trusted Agricultural Partner</h2>
+
+        <div class="benefits">
+
+            <div>✓ Quality Agricultural Products</div>
+            <div>✓ Reliable Customer Service</div>
+            <div>✓ Sustainable Farming Practices</div>
+            <div>✓ Customer Satisfaction</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
+
+    <div class="container">
+
+        <p class="section-label">GET IN TOUCH</p>
+
+        <h2>Contact AgroVision Farms</h2>
+
+        <p>Have questions or want to order our products?</p>
+
+        <form id="contactForm">
+
+            <input type="text" id="customerName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="customerEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="customerMessage"
+                      placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <h2>🌿 AgroVision Farms</h2>
+
+        <p>Growing Today, Feeding Tomorrow.</p>
+
+        <p>Ghana | info@agrovisionfarms.com</p>
+
+        <p class="copyright">
+            &copy; <span id="year"></span> AgroVision Farms.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
