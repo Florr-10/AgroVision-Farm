@@ -1,18 +1,19 @@
 
-// Select all FAQ question buttons
 const faqQuestions = document.querySelectorAll(".faq-question");
 
-// Add a click event to each question
 faqQuestions.forEach(function(question) {
-
     question.addEventListener("click", function() {
+        const faqItem = question.closest(".faq-item");
+        const isOpen = faqItem.classList.contains("active");
 
-        // Find the parent FAQ item
-        const faqItem = question.parentElement;
+        faqQuestions.forEach(function(otherQuestion) {
+            otherQuestion.setAttribute("aria-expanded", "false");
+            otherQuestion.closest(".faq-item").classList.remove("active");
+        });
 
-        // Open or close the answer
-        faqItem.classList.toggle("active");
-
+        if (!isOpen) {
+            faqItem.classList.add("active");
+            question.setAttribute("aria-expanded", "true");
+        }
     });
-
 });

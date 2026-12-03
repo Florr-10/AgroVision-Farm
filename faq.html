@@ -1,38 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQs | AgroVision Farms</title>
     <link rel="stylesheet" href="style.css">
+    <title>FAQs | AgroVision Farms</title>
+    
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- Navigation Bar -->
     <header class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">AgroVision Farms</a>
 
-            <nav>
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-controls="navMenu" aria-expanded="false"
+                    aria-label="Open navigation menu">â˜°</button>
+
+            <nav id="navMenu" aria-label="Main navigation">
                 <ul class="nav-menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="products.html">Products</a></li>
+                    <li><a href="product.html">Products</a></li>
                     <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="news.html">News</a></li>
                     <li><a href="faq.html" class="active">FAQs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="inner-hero faq-hero">
         <div class="container">
             <h1>Frequently Asked Questions</h1>
-            <p>Find answers to common questions about AgroVision Farms.</p>
+            <p>Find quick answers about our products, ordering process and deliveries.</p>
         </div>
     </section>
 
@@ -49,11 +56,11 @@
             <div class="faq-container">
 
                 <div class="faq-item">
-                    <button class="faq-question">
-                        What is AgroVision Farms?
-                        <span>+</span>
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+                        <span>What is AgroVision Farms?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
-                    <div class="faq-answer">
+                    <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
                         <p>
                             AgroVision Farms is a demonstration agricultural business
                             focused on crop production and supplying quality farm produce.
@@ -62,59 +69,86 @@
                 </div>
 
                 <div class="faq-item">
-                    <button class="faq-question">
-                        What products do you offer?
-                        <span>+</span>
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                        <span>What products do you offer?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
-                    <div class="faq-answer">
+                    <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
                         <p>
-                            Our website showcases products such as maize, rice and
-                            fresh vegetables.
+                            We offer maize, rice and fresh vegetables. Visit our
+                            <a href="product.html">products page</a> to view the available options.
                         </p>
                     </div>
                 </div>
 
                 <div class="faq-item">
-                    <button class="faq-question">
-                        How can I place an order?
-                        <span>+</span>
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+                        <span>How can I place an order?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
-                    <div class="faq-answer">
+                    <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
                         <p>
-                            You can explore the products page and contact us through
-                            the contact page to make an enquiry or discuss an order.
+                            Choose a product and send us an enquiry through the
+                            <a href="contact.html">contact page</a>. Include the product,
+                            quantity and preferred delivery location.
                         </p>
                     </div>
                 </div>
 
                 <div class="faq-item">
-                    <button class="faq-question">
-                        Do you offer delivery?
-                        <span>+</span>
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+                        <span>Do you offer delivery?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
-                    <div class="faq-answer">
+                    <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
                         <p>
-                            Please contact us to enquire about delivery availability
-                            and arrangements.
+                            Delivery availability depends on the location and order size.
+                            Contact us with your address and quantity to confirm options
+                            and delivery charges.
                         </p>
                     </div>
                 </div>
 
                 <div class="faq-item">
-                    <button class="faq-question">
-                        How can I contact AgroVision Farms?
-                        <span>+</span>
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+                        <span>How can I contact AgroVision Farms?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
-                    <div class="faq-answer">
+                    <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
                         <p>
-                            You can reach us through the contact page on this website.
+                            Use our <a href="contact.html">contact page</a> to send a message.
+                            We are also available by email at
+                            <a href="mailto:info@agrovisionfarms.com">info@agrovisionfarms.com</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+                        <span>Do you supply farms, restaurants or businesses?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6">
+                        <p>
+                            Yes. We welcome enquiries from households, restaurants,
+                            retailers and other businesses. Bulk order terms are agreed
+                            based on product availability and quantity.
                         </p>
                     </div>
                 </div>
 
             </div>
+
+            <div class="faq-contact">
+                <div>
+                    <span class="section-label">STILL HAVE A QUESTION?</span>
+                    <h3>Our team is ready to help.</h3>
+                </div>
+                <a class="btn" href="contact.html">Contact Us</a>
+            </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -124,8 +158,11 @@
         </div>
     </footer>
 
+    
+    
+
+
     <script src="script.js"></script>
     <script src="faq.js"></script>
-
 </body>
 </html>
