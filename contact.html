@@ -11,21 +11,23 @@
 <body>
 
     <!-- Navigation Bar -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">AgroVision Farms</a>
-
-            <nav>
-                <ul class="nav-menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="product.html">Products</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="faq.html">FAQs</a></li>
-                    <li><a href="contact.html" class="active">Contact</a></li>
-                </ul>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">&#127807; AgroVision Farms</a>
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+            <nav id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="product.html">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="faq.html">FAQ</a>
+                <a href="news.html">News</a>
+                <a href="contact.html" class="active">Contact</a>
             </nav>
+            <button class="cart-button" onclick="showCart()">
+                &#128722; Cart (<span id="cartCount">0</span>)
+            </button>
         </div>
     </header>
 
@@ -65,12 +67,12 @@
 
                     <div class="contact-detail">
                         <h4>Phone</h4>
-                        <p>+233 XX XXX XXXX</p>
+                        <p>+233 55 321 4802</p>
                     </div>
 
                     <div class="contact-detail">
                         <h4>Working Hours</h4>
-                        <p>Monday â€“ Friday: 8:00 AM â€“ 5:00 PM</p>
+                        <p>Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM</p>
                     </div>
                 </div>
 
@@ -87,8 +89,8 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email"
+                            <label for="customerEmail">Email Address</label>
+                            <input type="email" id="customerEmail"
                                    placeholder="Enter your email" required>
                         </div>
 
@@ -99,13 +101,13 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="message">Your Message</label>
-                            <textarea id="message" rows="5"
+                            <label for="customerMessage">Your Message</label>
+                            <textarea id="customerMessage" rows="5"
                                       placeholder="Write your message here..."
                                       required></textarea>
                         </div>
 
-                        <button type="submit" class="btn">Send Message</button>
+                        <button type="submit" class="btn primary">Send Message</button>
 
                         <p id="formMessage"></p>
 
@@ -117,10 +119,15 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="container">
-            <p>&copy; <span id="year"></span> AgroVision Farms. All Rights Reserved.</p>
+            <h2>&#127807; AgroVision Farms</h2>
             <p>Growing Today, Feeding Tomorrow.</p>
+            <p>Ghana | info@agrovisionfarms.com</p>
+            <p class="copyright">
+                &copy; <span id="year"></span> AgroVision Farms.
+                All Rights Reserved.
+            </p>
         </div>
     </footer>
 
