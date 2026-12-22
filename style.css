@@ -1002,3 +1002,8 @@ footer p {
     display: inline-block;
     margin-top: 24px;
 }
+.product-info .btn {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 10px;
+}
