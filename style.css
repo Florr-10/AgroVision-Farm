@@ -998,3 +998,7 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+.why-us .btn {
+    display: inline-block;
+    margin-top: 24px;
+}
